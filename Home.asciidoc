@@ -4,5 +4,6 @@ retro-fuse is a user-space filesystem (FUSE) for accessing ancient Unix filesyst
 
 Explore the following topics to learn more about retro-fuse
 
-link:Usage[Usage] +
-link:Examples[Examples]
+link:Usage[Usage] -- Overview of command line options and arguments +
+link:Examples[Examples] -- Practical examples of using retro-fuse +
+link:Design[Design] -- Design and operation of retro-fuse
