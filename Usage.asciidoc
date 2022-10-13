@@ -1,13 +1,15 @@
-*retro-fuse* consists of set of filesystem handler programs.  Each handler supports a different filesystem type.  Currently, the available handler programs are:
+*retro-fuse* consists of set of filesystem handler programs, each supporting a different filesystem type.  The currently available handler programs are:
 
 * `v6fs` -- Supports fifth and sixth edition filesystems
 * `v7fs` -- Supports seventh-edition filesystems
 * `bsd29fs` -- Supports 2.9BSD filesystems
 * `bsd211fs` -- Supports 2.11BSD filesystems
 
-Filesystem handler programs can be run directly from the command line, or they
+Filesystem handlers can be run directly from the command line, or they
 can be installed into `/usr/local/sbin` on the host system.  Installing into `/usr/local/sbin` makes it possible
 to mount filesystems using the standard mount(8) command.
+
+## _Mounting a Filesystem_
 
 To mount an ancient Unix filesystem, run the appropriate filesystem handler
 program directly, supplying the name of the block or image file containing
@@ -27,7 +29,7 @@ must always be run as root.
 
 ## _Filesystem Location_
 
-The first non-option argument to a filesystem handler program is the
+The first non-option argument to a filesystem handler is the
 storage location of the filesystem.  This can be a regular file containing
 an image of the filesystem, or a standard Unix block device.
 
@@ -37,16 +39,16 @@ not specified, the filesystem is assumed to start at the beginning of the
 file/device.
 
 
-## _Options_
+## _retro-fuse Options_
 
-The filesystem handler programs accept the standard set of options
+Filesystem handlers accept the standard set of options
 supported by the https://man7.org/linux/man-pages/man8/mount.8.html[mount(8)]
 command, as well as the FUSE mount options
 described in https://man7.org/linux/man-pages/man8/mount.fuse3.8.html[mount.fuse(8)].
-Additionally, the handlers provide their own set of options useful for
+Additionally, handlers provide their own set of options which are useful for
 dealing with ancient filesystems.
 
-The following is a summary of some of the more useful options:
+The following is a summary of some of the more commonly used options:
 
 `**-o ro**`;;
 
