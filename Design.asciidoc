@@ -10,7 +10,7 @@ symlinks (where appropriate). The code also provides a C API with semantics that
 modern Unix syscalls, making it possible to incorporate ancient filesystem access
 directly into other projects.
 
-## Architecture
+# Architecture
 
 image::image/retro-fuse-architecture.png[align="center"]
 
@@ -36,7 +36,7 @@ disk device which the upper layers use to implement block I/O.  This layer suppo
 block devices (e.g. a MicroSD card).
 
 
-## _Source Organization_
+# _Source Organization_
 
 ancient-src/v6/\*, ancient-src/v7/*, ... :::
 
@@ -57,7 +57,7 @@ src/fusecommon.c, src/v6fuse.c, src/v7fuse.c, ... :::
 src/dsk.[ch]:::
 *dsk layer* -- Virtual block-oriented disk device.
 
-### _Test Code Organization_
+# _Test Code Organization_
 
 test/retro-fuse-test.py:::
 
