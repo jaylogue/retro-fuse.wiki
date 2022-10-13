@@ -20,9 +20,9 @@ At the top of the stack is the *libfuse library* provided by the FUSE project.  
 
 The *FUSE application* layer is responsible for receiving callbacks from libfuse and making the appropriate calls into the filesystem API layer to perform the requested operation.  In many cases these calls are one-to-one with the operation being performed (e.g. an "open file" request from libfuse ends up calling an open() function in the filesystem API).  However the FUSE application layer is also responsible for conveying any context information that may influence the operation, such as the real and effective uids/gids of the process making the request.  The application layer also handles application initialization and termination, parsing command line options, and performing administrative tasks such as initializing a new filesystem.
 
-The *filesystem API* layer provides an API for accessing files on ancient filesystems which closely mimics the modern Unix filesystem API.  The notible exception from traditional Unix APIs is that errors are returned as return values rather than via errno.  The code in the API layer maps the modern API operations onto the apppropriate function calls in the ancient Unix kernel layer.  In some ways, this code is very similar to ancient C library code that performed kernel system calls, just without the syscall mechanism.
+The *Filesystem API* layer provides an API for accessing files on ancient filesystems which closely mimics the modern Unix filesystem API.  The notible exception from traditional Unix APIs is that errors are returned as return values rather than via errno.  The code in the API layer maps the modern API operations onto the apppropriate function calls in the ancient Unix kernel layer.  In some ways, this code is very similar to ancient C library code that performed kernel system calls, just without the syscall mechanism.
 
-The *ancient Unix kernel* layer contains the filesystem implementation and supporting source code from the original version of Unix.  Modifications to the original kernel code are
+The *Ancient Unix kernel* layer contains the filesystem implementation and supporting source code from the original version of Unix.  Modifications to the original kernel code are
 purposefully minimal, and consist mostly of syntactical and type compatibility
 changes. Additionally, a series of #defines and selective hand editing is
 used to add a prefix for functions and global variables (e.g. "v6_"), so
@@ -38,33 +38,24 @@ block devices (e.g. a MicroSD card).
 
 ## _Source Organization_
 
-ancient-src/v6/*:::
-ancient-src/v7/*:::
-ancient-src/.../*:::
+ancient-src/v6/\*, ancient-src/v7/*, ... :::
 
-*Ancient Unix kernel* -- Lightly modernized copy of ancient Unix source code
+*Ancient Unix kernel* -- Lightly modernized copy of ancient Unix source code.
 
-src/v6adapt.[ch]:::
-src/v7adapt.[ch]:::
-src/...adapt.[ch]:::
+src/v6adapt.[ch], src/v7adapt.[ch], ... :::
 
-*Unix adapter* -- Replacements for select ancient Unix functions
+*Unix adapter* -- Replacements for select ancient Unix functions.
 
-src/v6fs.[ch]:::
-src/v7fs.[ch]:::
-src/...fs.[ch]:::
+src/v6fs.[ch], src/v7fs.[ch], ... :::
 
-*filesystem API* -- Modern style API for accessing files in ancient filesystems
+*Filesystem API layer* -- Modern style API for accessing files in ancient filesystems.
 
-src/fusecommon.c:::
-src/v6fuse.c:::
-src/v7fuse.c:::
-src/...fuse.c:::
+src/fusecommon.c, src/v6fuse.c, src/v7fuse.c, ... :::
 
-*fuse app* -- Main program implementing the FUSE filesystem handler
+*FUSE app* -- Main program implementing the FUSE filesystem handler.
 
 src/dsk.[ch]:::
-*dsk layer* -- Virtual block-oriented disk device
+*dsk layer* -- Virtual block-oriented disk device.
 
 ### _Test Code Organization_
 
@@ -74,9 +65,7 @@ test/retro-fuse-test.py:::
 handler programs.  Automatically selects and invokes the appropriate tests based
 on the type of filesystem handler specified.
 
-test/V6Tests.py:::
-test/V7Tests.py:::
-test/...Tests.py:::
+test/V6Tests.py, test/V7Tests.py, ... :::
 
 *filesystem-specific tests* -- Filesystem
 functionality tests tailored to each filesystem type.
