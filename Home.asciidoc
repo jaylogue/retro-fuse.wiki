@@ -4,4 +4,4 @@ retro-fuse is a user-space filesystem (FUSE) for accessing ancient Unix filesyst
 
 Explore the following topics to learn more about retro-fuse
 
-link:Usage.asciidoc[Usage]
+link:Usage[Usage]
