@@ -1,9 +1,11 @@
 Welcome to the **retro-fuse wiki**
 
-retro-fuse is a user-space filesystem (FUSE) for accessing ancient Unix filesystems. It provides a way to initialize and mount filesystems created by ancient Unix systems on modern OSes.
+retro-fuse is a user-space filesystem (FUSE) for accessing ancient Unix filesystems. It provides a way to initialize and mount the filesystems used by ancient Unix systems on modern OSes.
 
 Explore the following topics to learn more about retro-fuse
 
-link:Usage[Usage] -- Overview of command line options and arguments +
+link:../blob/master/README.asciidoc#Building[Building] -- How to build retro-fuse from source +
+link:Usage[Usage] -- Overview of retro-fuse command line options and arguments +
 link:Examples[Examples] -- Practical examples of using retro-fuse +
-link:Design[Design] -- Design and operation of retro-fuse
+link:Design[Design] -- Design and operation of the retro-fuse code +
+link:Development-Blog[Development Blog] -- See what's happening with retro-fuse development +

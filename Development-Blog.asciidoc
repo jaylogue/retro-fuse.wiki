@@ -1,0 +1,20 @@
+Welcome to the **retro-fuse development blog**.
+
+This is intended to be an (infrequently updated) series of posts about development activities on retro-fuse.
+
+====
+*2022/10/14* -- An introduction, and entry into the 2022 RetroChallenge contest
+
+WWelcome to the first post in the new retro-fuse development blog. My name is Jay Logue, and I’m the author and (as of yet) sole contributor to retro-fuse.
+ 
+Looking back, it seems I have been working on retro-fuse for over a year and a half now. During that time, my efforts have certainly come in fits and starts, but a lot of good things have been achieved. retro-fuse now supports filesystems from 4 pivotal versions of ancient Unix: version 6 research Unix, version 7 research Unix, 2.9BSD and 2.11BSD. Additionally, the project now includes a comprehensive testing framework that (among other checks) verifies the correctness of generated filesystems using the original filesystem diagnostic tools (icheck, fsck, etc.). This latter feature gives me great confidence in the reliability of retro-fuse, and is one I’m most proud of.
+ 
+Despite these achievements, the past 6 months has seen a lull in work on retro-fuse. This is largely due to my focus on other personal projects, such as restoring a vintage memory extension box for use on my 1972 PDP-11/05 system. This has left me feeling like I have neglected the retro-fuse project.
+ 
+So, to reinvigorate my efforts on retro-fuse, I’ve decided to enter the 2022 RetroChallenge contest. RetroChallenge is a low-key, "friendly competition" intended to encourage work on projects of interest to retro-computing enthusiasts. Contestants are asked to complete a self-defined retro-computing project over the course of a month, documenting their progress along the way. Contest prizes, such as they are, are equally low-key, with winners essentially receiving a hearty "Thank You" from event organizers.
+ 
+My goal for the 2022 RetroChallenge is to add Xenix filesystem support to retro-fuse. This will be a somewhat unique task, in that, unlike the other versions of Unix supported, the original source code for Xenix is not readily available. Nonetheless, my (possibly naive) understanding is that Xenix filesystems are largely styled after their research Unix progenitors (e.g. v7 in the case of early Xenix versions). So my hope is to be able to repurpose existing ancient Unix code in support of this task.
+ 
+The first order of business, however, is to determine which versions of Xenix had distinct filesystem structures. Depending on how many there are, I will likely start with the earliest versions first.
+
+====
