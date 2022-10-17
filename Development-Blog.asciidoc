@@ -31,10 +31,10 @@ Complicating my understanding of Xenix history is the confusing progression of v
 
 For my purposes, which largely revolves around evolution of the filesystem structure, I break down the various iterations of Xenix into the following three groups:
 
-Early Xenix – Based on 7th Edition Unix and targeted at PDP-11, Z-8000 and some 68000 systems.  Although there are various first-hand accounts of these versions in the day, the actual bits seem to have been lost to time.
+**_Early Xenix_** – Based on 7th Edition Unix and targeted at PDP-11, Z-8000 and some 68000 systems.  Although there are various first-hand accounts of these versions in the day, the actual bits seem to have been lost to time.
 
-Xenix V3.0 variants – Based on Unix System III and targeted at a variety of hardware, including the IBM PC/AT, the Apple Lisa, the Tandy Models 16 and 6000, and a smattering of Altos machines.  Installation media is available for most of these versions, and emulators capable of running Xenix exist for the PC/AT, Lisa and Tandy machines.
+**_Xenix V3.0 variants_** – Based on Unix System III and targeted at a variety of hardware, including the IBM PC/AT, the Apple Lisa, the Tandy Models 16 and 6000, and a smattering of Altos machines.  Installation media is available for most of these versions, and emulators capable of running Xenix exist for the PC/AT, Lisa and Tandy machines.
 
-Xenix System V variants – Based on Unix System V and targeting various hardware, including the original IBM PC/XT as well as 386-based IBM compatibles.  Installation media is available and should be runnable on emulators such as qemu, virtualbox and vmware.
+**_Xenix System V variants_** – Based on Unix System V and targeting various hardware, including the original IBM PC/XT as well as 386-based IBM compatibles.  Installation media is available and should be runnable on emulators such as qemu, virtualbox and vmware.
 
 
