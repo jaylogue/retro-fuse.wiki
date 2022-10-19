@@ -1,8 +1,4 @@
-= Installing IBM PC XENIX 1.0 using 86Box
-
-The following instructions show how to install IBM PC XENIX 1.0 using the https://86box.net/[86Box IBM PC Emulator] (v3.7.1, build 4032).
-
-IBM PC XENIX 1.0 was a port of Xenix 3.0 created by Microsoft and IBM in 1984 for the IBM PC/AT model 5170.
+The following instructions show how to install IBM PC XENIX 1.0 using the https://86box.net/[86Box IBM PC Emulator] (v3.7.1, build 4032).  IBM PC XENIX 1.0 was a port of Xenix 3.0 created by Microsoft and IBM in 1984 for the IBM PC/AT model 5170.
 
 _**A NOTE ABOUT XENIX VERSIONS**_ : Xenix version numbering can be quite confusing to the uninitiated.  The instructions given here apply specifically to **IBM PC XENIX 1.0**, which was a variant of **Xenix 3.0** based on AT&T UNIX System III that ran only on the IBM PC/AT.  Sometime after this version was released, SCO produced a series of follow-on Xenix releases that were based on AT&T UNIX System V.  These releases, which ran on 8086, 286 and 386 systems, were titled **XENIX System V**.  Confusingly, the later XENIX System V releases had version numbers which overlapped the numbers used by earlier releases.  For example, SCO XENIX System V version 2.1.3 for 8086, was released _after_ SCO XENIX 3.0 for the IBM PC. These intstructions _do not_ apply to the later XENIX System V releases.
 
