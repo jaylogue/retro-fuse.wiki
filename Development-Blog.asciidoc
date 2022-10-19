@@ -37,4 +37,19 @@ For my purposes, which largely revolves around evolution of the filesystem struc
 
 **_Xenix System V variants_** – Based on Unix System V and targeting various hardware, including the original IBM PC/XT as well as 386-based IBM compatibles.  Installation media is available and should be runnable on emulators such as qemu, virtualbox and vmware.
 
+== 2022/10/19 -- Running Xenix in emulation
+
+Having sorted the various versions of Xenix in my head, it was time to get a live Xenix system running in emulation.  I have selected IBM PC Xenix 1.0 as the initial candidate.  This is a port of Xenix 3.0, and is one of the earliest versions of Xenix for which installation images exist (see http://www.bitsavers.org/bits/IBM/PC/Xenix/IBM_XENIX_1.0_1984.zip[here] and http://tenox.pdp-11.ru/os/xenix/microsoft/microsoft-xenix10.rar[here]).
+
+IBM PC Xenix 1.0 requires a true PC/AT (286) compatible system for installation.  It will not work on the original PC or XT systems (8088) or on later 386 systems.  Word on the street is that Microsoft played tricks with the 286 port of Xenix 3.0 that made it incompatible with later Intel processors.  Unfortunately, this limits the range of available emulators.  Although many people have reported success using qemu to boot Xenix, all of these were accomplished using the later System V variants, which appear to be more tolerant of 386 systems.  (Others have shown success using VirtualBox, however these required patches to the Xenix binaries).
+
+For this effort, I chose to use the excellent https://86box.net/[86Box IBM PC Emulator] package (v3.7.1, build 4032).  86Box contains a fairly accurate IBM PC AT emulation, with lots of support for emulating period PC hardware.  Other emulators with true 286 emulation would likely work as well, such as PCem (a precursor of 86Box being developed in parallel).
+
+Installing IBM PC Xenix 1.0 turned out to be relatively straightforward, with only a few gotchas.  Helpfully, copies of the http://tenox.pdp-11.ru/os/xenix/ibm/Documentation/IBM_XENIX_Installation_Guide.pdf[IBM PC Xenix 1.0 Installation Guide], which describes the installation process, are available online.
+
+The gotchas I ran into mainly involved the choice of period-correct hardware.  For example, this version of Xenix is sensitive to the type of display adapter chosen, requiring the use of an MDA video card, or a CGA card in 80 column mode.  Using something more modern than this, such as an EGA or VGA card, will result in a kernel hang.
+
+To aid others in following my path, I have created a wiki page describing the exact steps for link:Installing-IBM-PC-XENIX-1.0-using-86Box[Installing IBM PC XENIX 1.0 using 86Box].
+
+Once the base operating system was installed, I was able to install the development system (available http://www.bitsavers.org/bits/IBM/PC/Xenix/IBM_XENIX_1.0_Software_Development_System/[here]), which gave me access to the system header files.  These header file will be the starting point for the next step of my journey, which is understanding the Xenix 3.0 filesystem layout on disk and how it relates to 7th edition Unix and/or AT&T Unix System III.
 
