@@ -51,5 +51,10 @@ The gotchas I ran into mainly involved the choice of period-correct hardware.  F
 
 To aid others in following my path, I have created a wiki page describing the exact steps for link:Installing-IBM-PC-XENIX-1.0-using-86Box[Installing IBM PC XENIX 1.0 using 86Box].
 
-Once the base operating system was installed, I was able to install the development system (available http://www.bitsavers.org/bits/IBM/PC/Xenix/IBM_XENIX_1.0_Software_Development_System/[here]), which gave me access to the system header files.  These header file will be the starting point for the next step of my journey, which is understanding the Xenix 3.0 filesystem layout on disk and how it relates to 7th edition Unix and/or AT&T Unix System III.
+image::image/IBM-PC-XENIX-1.0-login-screen.png[align="center"]
 
+Once the base operating system was installed, I was able to install the development system (available http://www.bitsavers.org/bits/IBM/PC/Xenix/IBM_XENIX_1.0_Software_Development_System/[here]).
+
+This gave me access to the system header files.  These header files will be the starting point for the next step of my journey, which is understanding the Xenix 3.0 filesystem layout on disk and how it relates to 7th edition Unix and/or AT&T Unix System III...
+
+image::image/IBM-PC-XENIX-1.0-filsys-in-vi.png[align="center"]
