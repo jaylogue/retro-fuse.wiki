@@ -4,7 +4,7 @@ The following instructions show how to install IBM PC XENIX 1.0 using the https:
 
 IBM PC XENIX 1.0 was a port of Xenix 3.0 created by Microsoft and IBM in 1984 for the IBM PC/AT model 5170.
 
-**A NOTE ABOUT XENIX VERSIONS** -- Xenix version numbering can be quite confusing to the uninitiated.  The instructions given here apply specically to **IBM PC XENIX 1.0**, which was a variant of Xenix based on AT&T UNIX System III that ran only on the 286.  Sometime after this version was made, SCO produced a series of follow-on Xenix releases that were based on AT&T UNIX System V.  These releases were titled **XENIX System V**, and ran on 8086, 286 and 386 systems.  These intstructions _do not_ apply to the later XENIX System V releases.
+_**A NOTE ABOUT XENIX VERSIONS**_ : Xenix version numbering can be quite confusing to the uninitiated.  The instructions given here apply specifically to **IBM PC XENIX 1.0**, which was a variant of **Xenix 3.0** based on AT&T UNIX System III that ran only on the IBM PC/AT.  Sometime after this version was released, SCO produced a series of follow-on Xenix releases that were based on AT&T UNIX System V.  These releases, which ran on 8086, 286 and 386 systems, were titled **XENIX System V**.  Confusingly, the later XENIX System V releases had version numbers which overlapped the numbers used by earlier releases.  For example, SCO XENIX System V version 2.1.3 for 8086, was released _after_ SCO XENIX 3.0 for the IBM PC. These intstructions _do not_ apply to the later XENIX System V releases.
 
 == Hardware Limitations
 
@@ -14,7 +14,7 @@ Being very old software, IBM PC XENIX 1.0 places a number of limits on the type 
 
 * The machine must be configured with an MDA video card (IBM or compatible), or a CGA video card in 80 column mode.  The Xenix kernel will hang if used with an EGA adapter or a CGA card in 40-column mode.
 
-* The machine must be configured with at least one 1.2MB 5-1/4 inch floppy drive connected to the standard IBM PC/AT floppy controller.
+* The machine must be configured with at least one 1.2MB 5-1/4" floppy drive connected to the standard IBM PC/AT floppy controller.
 
 * The PC/AT BIOS must be configured with the correct floppy and hard drive types prior to installation.
 
@@ -85,6 +85,7 @@ image::image/IBM-PC-XENIX-1.0-boot-loader-screen.png[align="center"]
 ```
     : fd /xenix.fd
 ```
+
 * Once the installation kernel has booted, the system should show the installer shell screen:
 
 image::image/IBM-PC-XENIX-1.0-install-shell-screen.png[align="center"]
@@ -103,7 +104,7 @@ image::image/IBM-PC-XENIX-1.0-install-shell-screen.png[align="center"]
 
 * Once the initial root filesystem has been constructed, the system will display the message **'XENIX SYSTEM INSTALLATION COMPLETE'**
 
-* At the installer shell prompt (#), run the `haltsys`` program to halt the system.
+* At the installer shell prompt (#), run the `haltsys` program to halt the system.
 
 ```
     # haltsys
