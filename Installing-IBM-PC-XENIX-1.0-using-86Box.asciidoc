@@ -71,12 +71,13 @@ Being very old software, IBM PC XENIX 1.0 places a number of limits on the type 
 
 image::image/IBM-PC-XENIX-1.0-boot-loader-screen.png[align="center"]
 
-* At the boot loader prompt, run the `/etc/badtrack` program to initialize the bad track table on the system drive.  When prompted to start the program, press ENTER.  When prompted to enter additional bad tracks, press ENTER.
+* At the boot loader prompt, run the `/etc/badtrack` program to initialize the bad track table on the system drive.  When prompted to start the program, press ENTER.  When prompted to enter additional bad tracks, press ENTER.  When `badtrack` finishes, reboot the system.
 
 ```
     : fd /etc/badtrack
 ```
-* At the boot program prompt, start the Xenix installation process by loading and running the installation kernel.  When prompted to start the program, press ENTER. 
+
+* At the boot program prompt, start the Xenix installation process by loading the installation kernel.  When prompted to start the program, press ENTER. 
 
 ```
     : fd /xenix.fd
