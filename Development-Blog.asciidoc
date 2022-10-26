@@ -55,6 +55,25 @@ image::image/IBM-PC-XENIX-1.0-login-screen.png[align="center"]
 
 Once the base operating system was installed, I was able to install the development system (available http://www.bitsavers.org/bits/IBM/PC/Xenix/IBM_XENIX_1.0_Software_Development_System/[here]).
 
-This gave me access to the system header files.  These header files will be the starting point for the next step of my journey, which is understanding the Xenix 3.0 filesystem layout on disk and how it relates to 7th edition Unix and/or AT&T Unix System III...
+This gave me access to the system header files.  These header files will be the starting point for the next step of my journey, which is understanding the Xenix filesystem layout on disk and how it relates to 7th edition Unix and/or AT&T Unix System III...
 
 image::image/IBM-PC-XENIX-1.0-filsys-in-vi.png[align="center"]
+
+== 2022/10/26 -- Xenix filesystem structure
+
+A necessary part of my task is understanding exactly how the Xenix filesystem is organized on disk. In the Unixes of this era, the filesystem structure was largely defined by a set of C structures and defines declared in system header files.  Perhaps the most important of these is the `filsys` struct which defines the on-disk structure of the filesystem’s super block. Bell Labs evolved the C structures that define the Unix filesystem many times over the course of Unix history.  Additionally, each time a particular release of Unix was ported to a new system there was an opportunity for those doing the porting to tweak the filesystem structure to their particular needs. Unsurprisingly, the Xenix filesystem shows exactly this sort of tweaking, with new, Xenix-specific fields being added to the `filsys` structure as compared to the base Unix source.
+
+Complicating the picture further is the fact that, because C structures are used to define the format, the exact binary arrangement of the bytes on disk is ultimately determined by the system’s C compiler, and by the target processor architecture.  For example, the count of free blocks stored in the superblock will have a different layout on disk depending on whether the target system is little or big-endian.  From the point of view of retro-fuse, each one of these combinations (C structure definition, system endianness, custom filesystem tweaks) essentially constitutes a distinct filesystem type, requiring some amount of unique code in each case.
+
+To make sense of the different versions, I’ve compiled a filesystem comparison document that shows the parameters and structures of the Xenix filesystem and compares them to their counterparts from the original AT&T Unix source.  This information was gathered from the various versions of early Xenix (up to 3.0) I could find online.
+
+link:Xenix-Filesystem-Comparison.asciidoc[Xenix Filesystem Comparison]
+
+In a nutshell, I have identified four distinct Xenix filesystem layouts:
+
+* 7th Edition-based fileysystems, 512B blocks, big-endian (TRS-XENIX v1.x)
+* 7th Edition-based fileysystems, 512B blocks, little-endian (Altos Xenix 2.x for ACS 8600)
+* System III-based filesystems, 512B blocks, big-endian (Tandy 68000 XENIX v3.x)
+* System III-based filesystems, 1KB blocks, little-endian format (IBM PC XENIX 1.0)
+
+Next up, how best to organize the code to read and write these filesystems.
