@@ -67,7 +67,7 @@ Complicating the picture further is the fact that, because C structures are used
 
 To make sense of the different versions, I’ve compiled a filesystem comparison document that shows the parameters and structures of the Xenix filesystem and compares them to their counterparts from the original AT&T Unix source.  This information was gathered from the various versions of early Xenix (up to 3.0) I could find online.
 
-link:Xenix-Filesystem-Comparison.asciidoc[Xenix Filesystem Comparison]
+link:Xenix-Filesystem-Comparison[Xenix Filesystem Comparison]
 
 In a nutshell, I have identified four distinct Xenix filesystem layouts:
 
