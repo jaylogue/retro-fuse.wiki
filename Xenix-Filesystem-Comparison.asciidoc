@@ -7,11 +7,12 @@ of Xenix filesystems (specifically, Xenix V and beyond) have yet to be analyzed.
 
 === Xenix versions derrived from 7th Edition Unix
 
-[width=100,cols="100,100"]
+[cols="100,100"]
 !===
-|7th Edition|TRS-XENIX v01.03.00 / Microsoft XENIX-68000 v2.3a, +
-Altos Xenix 2.2 for ACS 8600 R1.0c (CDC-114)
-a|```
+|**7th Edition**|**TRS-XENIX v01.03.00 (Microsoft XENIX-68000 v2.3a)**, +
+**Altos Xenix 2.2 for ACS 8600 R1.0c (CDC-114)**
+a|
+```
 #define	BSIZE	512
 
 struct	filsys
@@ -65,7 +66,8 @@ struct dinode
 
 #define	INOPB	8
 ```
-a|```
+a|
+```
 #define	BSIZE	512
 
 struct filsys
@@ -119,14 +121,16 @@ struct dinode
 
 #define	INOPB	8
 ```
+
 !===
 
 === Xenix versions derrived from System III Unix
 
-[width=100,cols="100,100,100"]
+[cols="100,100,100"]
 !===
-|System III|IBM PC XENIX 1.0|Tandy 68000/XENIX v03.01.00 / Microsoft XENIX v3.0
-a|```
+|**System III**|**IBM PC XENIX 1.0**|**Tandy 68000/XENIX v03.01.00 (Microsoft XENIX v3.0)**
+a|
+```
 #define	BSIZE	512 
 
 struct filsys
@@ -190,7 +194,8 @@ struct dinode
 
 #define	INOPB	8
 ```
-a|```
+a|
+```
 #define	BSIZE	1024
 
 struct  filsys
@@ -255,7 +260,8 @@ struct dinode
 #define INOPB (BSIZE/
       sizeof(struct dinode))
 ```
-a|```
+a|
+```
 #define BSIZE   512
 
 struct filsys
@@ -320,4 +326,5 @@ struct dinode
 #define INOPB (BSIZE/
       sizeof(struct dinode))
 ```
+
 !===
