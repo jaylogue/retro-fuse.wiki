@@ -3,9 +3,9 @@ versions of the Xenix filesystem with their counterparts from the original AT&T 
 source code.
 
 Currently the tables cover early versions of Xenix only, up to Xenix 3.0.  Later versions
-of Xenix filesystems (specifically, Xenix V and beyond) have yet to be analyzed.
+of Xenix (specifically, Xenix V and beyond) have yet to be analyzed.
 
-=== Xenix versions derrived from 7th Edition Unix
+=== Xenix versions derived from 7th Edition Unix
 
 [cols="100,100"]
 !===
@@ -124,7 +124,7 @@ struct dinode
 
 !===
 
-=== Xenix versions derrived from System III Unix
+=== Xenix versions derived from System III Unix
 
 [cols="100,100,100"]
 !===
