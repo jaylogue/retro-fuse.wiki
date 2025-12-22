@@ -1,6 +1,6 @@
 *retro-fuse* consists of set of filesystem handler programs, each supporting a different filesystem type.  The currently available handler programs are:
 
-* `v6fs` -- Supports fifth and sixth edition filesystems
+* `v6fs` -- Supports forth, fifth and sixth edition filesystems
 * `v7fs` -- Supports seventh-edition filesystems
 * `bsd29fs` -- Supports 2.9BSD filesystems
 * `bsd211fs` -- Supports 2.11BSD filesystems
@@ -96,6 +96,8 @@ The size of a block varies by filesystem type:
 [options="header",width="40%"]
 |=======================
 |Filesystem|Block Size (bytes)
+|v4    |512
+|v5    |512
 |v6    |512
 |v7    |512
 |2.9BSD    |1024
